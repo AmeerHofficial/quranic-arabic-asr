@@ -1,0 +1,36 @@
+# Python temporary files and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Hugging Face downloaded caches
+huggingface_cache/
+
+# Audio and downloaded dataset files
+audio_samples/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.parquet
+
+# Model weights and training checkpoints
+checkpoints/
+training/runs/
+training/output/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Local machine files
+.DS_Store
+._*
+*.log

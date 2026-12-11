@@ -1,0 +1,5 @@
+Dataset: tarteel-ai/everyayah
+Revision: 6ea510862d64f59e555a4a8363eebc0f415621df
+Split: test; metadata rows inspected: 23473
+Reciter counts: {'abdulsamad': 582, 'abdul_basit': 1211, 'abdullah_basfar': 589, 'abdullah_matroud': 614, 'abdurrahmaan_as-sudais': 607, 'abu_bakr_ash-shaatree': 634, 'ahmed_neana': 598, 'ahmed_ibn_ali_al_ajamy': 1788, 'akram_alalaqimy': 602, 'alafasy': 590, 'ali_hajjaj_alsuesy': 586, 'fares_abbad': 591, 'ghamadi': 608, 'hani_rifai': 559, 'husary': 1824, 'karim_mansoori': 18, 'khaalid_abdullaah_al-qahtaanee': 576, 'maher_al_muaiqly': 564, 'menshawi': 527, 'minshawi': 536, 'mohammad_al_tablaway': 629, 'muhammad_abdulkareem': 604, 'muhammad_ayyoub': 624, 'muhammad_jibreel': 629, 'muhsin_al_qasim': 591, 'mustafa_ismail': 199, 'nasser_alqatami': 580, 'parhizgar': 583, 'sahl_yassin': 613, 'salaah_abdulrahman_bukhatir': 608, 'saood_ash-shuraym': 609, 'yaser_salamah': 589, 'yasser_ad-dussary': 628, 'aziz_alili': 613, 'khalefa_al_tunaiji': 566, 'mahmoud_ali_al_banna': 604}
+Duration range: 1.07 to 210.10 seconds
