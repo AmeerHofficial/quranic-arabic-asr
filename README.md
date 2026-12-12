@@ -1,6 +1,6 @@
 # Quranic Arabic Speech Recognition
 
-This research project investigates real-time automatic speech recognition (ASR) for Quranic Arabic. It will establish a pretrained Whisper baseline, evaluate whether LoRA fine-tuning improves transcription accuracy, and measure inference speed, memory use, and streaming behavior.
+This research project investigates real-time automatic speech recognition (ASR) for Quranic Arabic. It reports a pretrained Whisper baseline and will evaluate whether LoRA fine-tuning improves transcription accuracy, then measure inference speed, memory use, and streaming behavior.
 
 ## Current status
 
@@ -8,7 +8,8 @@ This research project investigates real-time automatic speech recognition (ASR) 
 - The EveryAyah test-split metadata was audited.
 - A reproducible 200-record test sample was selected.
 - A one-record validation smoke test confirmed that audio decoding and inference work. This was a pipeline check, not a formal benchmark.
-- The formal baseline evaluation and LoRA training have not yet been completed.
+- The pretrained Whisper Small baseline was evaluated on the selected 200-record test sample. Aggregate results are reported below.
+- Validation error analysis and development decisions remain in progress; LoRA training has not started.
 
 ## Dataset
 
@@ -24,9 +25,18 @@ The full audio dataset is not stored in this repository. The Hugging Face datase
 
 The pretrained model is `openai/whisper-small`, pinned to revision `973afd24965f72e36ca33b3055d56a652f456b4d`.
 
-The planned evaluation will:
+The completed pretrained baseline used the fixed 200-record test sample. Its corpus-level results were:
 
-- Compare the pretrained model with a LoRA fine-tuned model, if baseline results support fine-tuning.
+| Text condition | WER | CER |
+| --- | ---: | ---: |
+| Diacritics preserved | 120.24% | 53.05% |
+| Diacritics removed | 46.66% | 22.97% |
+
+These scores describe the selected sample, not the full test split. Per-record predictions remain local because the dataset card does not document permissions for redistribution of individual recordings.
+
+Development decisions, including whether to apply non-training fixes or LoRA, will be based on validation data. The final comparison will use the same fixed test sample. The remaining measurements are planned to:
+
+- Compare the pretrained model with a LoRA fine-tuned model, if validation results support fine-tuning.
 - Measure word error rate (WER) and character error rate (CER), with and without Arabic diacritics.
 - Measure inference speed and memory use.
 - Test streaming partial transcripts and measure first-transcript latency. The sub-second target is an objective, not a result established so far.
